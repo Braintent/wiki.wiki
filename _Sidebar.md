@@ -1,1 +1,2 @@
-* https://github.com/Braintent/wiki/wiki/Second-page
+https://github.com/Braintent/wiki/wiki
+* [Second](https://github.com/Braintent/wiki/wiki/Second-page)
