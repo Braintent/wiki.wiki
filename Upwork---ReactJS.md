@@ -352,7 +352,7 @@ Note: There may be more than one right answer.
 ## In React.Component which Method fires before rendering with new props or state?
 
 - **shouldComponentUpdate() { }**
-- componentWillUpdate() { }
+- **componentWillUpdate() { }** ??? http://busypeoples.github.io/post/react-component-lifecycle/
 - componentDidUpdate() { }
 - componentWillUnmount() { }
 
