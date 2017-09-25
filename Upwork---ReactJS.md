@@ -1226,3 +1226,27 @@ Note: There may be more than one right answer.
 - subscribe(listener)
 - reducer composition()
 - **None of the above**
+
+## Which of the following functions belong to ReactDOM? (Check all that apply)
+-   render() <<<
+-   renders()
+-   getElementById()
+-   findDOMNode() <<<
+-   All of the above
+
+
+## What is true about context inside a component?    
+-   Context is no longer available anywhere in ReactJs app
+-   nextContext can be accessed at shouldComponentUpdate <<<<
+-   Context is not available in the constructor
+-   None of the above
+
+## Which  function is invoked just before render() during initial rendering?
+-   Неправильный ответ
+
+## How can you stop event propagation inside event handler? (Check all that apply)
+-   Return false
+-   Use `event.stopPropagation()` <<<
+-   Use `event.preventDefault()`
+-   Return true
+-   None of the above
