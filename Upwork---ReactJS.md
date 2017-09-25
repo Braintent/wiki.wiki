@@ -834,7 +834,7 @@ return false;
 - **null**
 - 0
 - **false**
-- undefined
+- **undefined** ???
 - All of the above
 
 ## How do you add a default property to a component?
