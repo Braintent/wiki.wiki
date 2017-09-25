@@ -1,5 +1,7 @@
-#
-# PropTypes is used for ___ ?
+http://busypeoples.github.io/post/react-component-lifecycle/
+https://facebook.github.io/react/docs/react-component.html
+
+## PropTypes is used for ___ ?
 
 - getInitialState
 - Validation
