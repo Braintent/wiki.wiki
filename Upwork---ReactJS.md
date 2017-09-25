@@ -230,10 +230,10 @@ return (
 
 ## Which function is invoked just before render() during initial rendering?
 
-- **componentDidMount()**
+- componentDidMount()
 - componentBeforeOccur()
 - componentWillReceiveMount()
-- componentWillMount()
+- **componentWillMount()**
 
 ## Which of the following are correct React PropTypes? Check all that apply.
 
@@ -248,8 +248,8 @@ return (
 - inline
 - flex
 - block
-- browser dependent
-- **none**
+- **browser dependent**??
+- none
 - inherit
 - inline-block
 
@@ -1242,9 +1242,6 @@ Note: There may be more than one right answer.
 -   nextContext can be accessed at shouldComponentUpdate <<<<
 -   Context is not available in the constructor
 -   None of the above
-
-## Which  function is invoked just before render() during initial rendering?
--   Неправильный ответ
 
 ## How can you stop event propagation inside event handler? (Check all that apply)
 -   Return false
