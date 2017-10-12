@@ -1,3 +1,14 @@
+## Cоставление резюме
+
+*  [What personal details should be on my CV?](https://www.monster.co.uk/career-advice/article/what-personal-details-should-be-on-my-cv)
+*  [Key Skills that all CVs Need](https://www.monster.co.uk/career-advice/article/key-skills-that-all-cvs-need)
+
+## Rising Talent
+
+*  [Become a Rising Talent](https://support.upwork.com/hc/en-us/articles/211063228-Become-a-Rising-Talent)
+*  [Join Premium Programs for Freelancers](https://support.upwork.com/hc/en-us/articles/235060368-Join-Premium-Programs-for-Freelancers)
+
+
 ## [How to Create a Proposal That Wins Jobs](https://www.upwork.com/hiring/for-freelancers/how-to-create-a-proposal-that-wins-jobs/)
 
 1.  Отклики должны быть краткими.
