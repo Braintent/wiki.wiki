@@ -8,6 +8,12 @@
 *  [Become a Rising Talent](https://support.upwork.com/hc/en-us/articles/211063228-Become-a-Rising-Talent)
 *  [Join Premium Programs for Freelancers](https://support.upwork.com/hc/en-us/articles/235060368-Join-Premium-Programs-for-Freelancers)
 
+## Proposals
+
+*  [Submitting a Winning Proposal on Upwork](https://www.upwork.com/hiring/for-freelancers/submitting-a-winning-proposal-on-upwork/)
+*  [10 Ways to Be More Professional on Upwork](https://www.upwork.com/hiring/for-freelancers/be-more-professional-on-upwork/)
+*  [17 Tips for Boosting Your Success on Upwork](https://www.upwork.com/hiring/for-freelancers/17-tips-for-boosting-your-success-on-upwork/)
+
 
 ## [How to Create a Proposal That Wins Jobs](https://www.upwork.com/hiring/for-freelancers/how-to-create-a-proposal-that-wins-jobs/)
 
