@@ -1,7 +1,7 @@
 # React notes
 
 ## React constructor ES6 vs ES7
-[Stackoverflow](https://stackoverflow.com/questions/35662932/react-constructor-es6-vs-es7)
+[Источник Stackoverflow](https://stackoverflow.com/questions/35662932/react-constructor-es6-vs-es7)
 
 ### ES6
 ```js
@@ -48,7 +48,7 @@ export class Counter extends React.Component {
 *  Possibly allow VMs to pre-emptively optimize objects created from a class with some of these hints on them.
 
 ## Детализация React propTypes
-[Источник](https://iamakulov.com/notes/deep-proptypes)
+[Источник](https://iamakulov.com/notes/deep-proptypes)  
 Из двух вариантов:
 ```js
 class Header extends React.Component {
