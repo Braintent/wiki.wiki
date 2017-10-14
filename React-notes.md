@@ -1,6 +1,7 @@
 # React notes
 
-## [React constructor ES6 vs ES7](https://stackoverflow.com/questions/35662932/react-constructor-es6-vs-es7)
+## React constructor ES6 vs ES7
+[Stackoverflow](https://stackoverflow.com/questions/35662932/react-constructor-es6-vs-es7)
 
 ### ES6
 ```js
@@ -45,3 +46,38 @@ export class Counter extends React.Component {
 *  Where declarative interpretation of expectations are useful. Some examples include editors so that they can make use of this info for typeaheads/inference, TypeScript/Flow can make use of this to allow their users to express intentions about the shapes of their classes
 *  Allowing general users to use this for just human-readable documentation about properties separate from potentially complex initialization logic
 *  Possibly allow VMs to pre-emptively optimize objects created from a class with some of these hints on them.
+
+## Детализация React propTypes
+[Источник](https://iamakulov.com/notes/deep-proptypes)
+Из двух вариантов:
+```js
+class Header extends React.Component {
+  static propTypes = {
+    items: PropTypes.array,
+    counters: PropTypes.object,
+  };
+  
+  // ...
+}
+```
+или
+```js
+class Header extends React.Component {
+  static propTypes = {
+    items: PropTypes.arrayOf(PropTypes.shape({
+      id: PropTypes.string.isRequired,
+      name: PropTypes.string.isRequired,
+      link: PropTypes.string.isRequired,
+    })).isRequired,
+    counters: PropTypes.objectOf(PropTypes.number).isRequired,
+  };
+
+  // ...
+}
+```
+предпочтительнее второй, по двум причинам:
+
+1.  React определит где ошибка.
+2.  Интерфейс компонента нагляднее.
+
+Детализация необязательна, если компонент только передает props дочернему компоненту и не заботится об их структуре.
