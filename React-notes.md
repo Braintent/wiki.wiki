@@ -1,5 +1,7 @@
 # React notes
 
+Полезное:
+*  [Find your perfect React starter project](http://andrewhfarmer.com/starter-project/)
 Прочитать:
 *  https://iamakulov.com/
 
