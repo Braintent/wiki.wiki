@@ -96,6 +96,7 @@ class Header extends React.Component {
 *  В папке utils следует размещать файлы типа formatDate.js, toNumber.js, toString.js...
 *  Используя redux, **следует попытаться actions/reducer/constants написать в одном файле**, к примеру, <component>-module.js. Обновление 4-х файлов слишком затратно. И если файл увеличится, то его всегда можно осмысленно разделить. 
 *  [Именование файлов](https://github.com/sindresorhus/eslint-plugin-unicorn/issues/23#issuecomment-305911597) лучше делать в зависимости от содержания. 
+
   | Содержание | Наименование |
   | ------------- | ------------- |
   | Class | PascalCase |
