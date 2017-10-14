@@ -1,5 +1,8 @@
 # React notes
 
+Прочитать:
+*  https://iamakulov.com/
+
 ## React constructor ES6 vs ES7
 [Источник Stackoverflow](https://stackoverflow.com/questions/35662932/react-constructor-es6-vs-es7)
 
