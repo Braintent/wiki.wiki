@@ -94,7 +94,7 @@ class Header extends React.Component {
 *  Состояние должен хранить контроллер (loading, error, data).
 *  Если файл содержит JSX, то в его имени следует использовать расширение .jsx.
 *  В папке utils следует размещать файлы типа formatDate.js, toNumber.js, toString.js...
-*  Используя redux, **следует попытаться actions/reducer/constants написать в одном файле**, к примеру, <component>-module.js. Обновление 4-х файлов слишком затратно. И если файл увеличится, то его всегда можно осмысленно разделить. 
+*  Используя redux, **[следует попытаться actions/reducer/constants написать в одном файле](https://medium.com/@zachdahl_98642/i-feel-strongly-regarding-two-things-cee6ee90813a)**, к примеру, <component>-module.js. Обновление 4-х файлов слишком затратно. И если файл увеличится, то его всегда можно осмысленно разделить. 
 *  [Именование файлов](https://github.com/sindresorhus/eslint-plugin-unicorn/issues/23#issuecomment-305911597) лучше делать в зависимости от содержания. 
 
   | Содержание | Наименование |
