@@ -3,7 +3,7 @@
 ## [React constructor ES6 vs ES7](https://stackoverflow.com/questions/35662932/react-constructor-es6-vs-es7)
 
 ### ES6
-```
+```js
 export class Counter extends React.Component {
   constructor(props) {
     super(props);
@@ -24,7 +24,7 @@ Counter.propTypes = { initialCount: React.PropTypes.number };
 Counter.defaultProps = { initialCount: 0 };
 ```
 ### ES7
-```
+```js
 export class Counter extends React.Component {
   static propTypes = { initialCount: React.PropTypes.number };
   static defaultProps = { initialCount: 0 };
