@@ -1,3 +1,5 @@
+* **Словарь терминов - это хорошо!**
+
 ### Named Function Expression
 ```js
 var factorial = function me(n) {
