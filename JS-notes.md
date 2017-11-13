@@ -21,7 +21,7 @@ createForm(..)      // create, "создает" форму
 checkPermission(..) // check, "проверяет" разрешение, возвращает true/false
 validateValue(..)   // validate, "проверяет" введенное значение 
 ```
-is.. и check.. обычно возвращают true/false
+is.. и check.. обычно возвращают `true/false`
 
 ### Уровни вложенности
 
