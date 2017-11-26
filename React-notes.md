@@ -5,6 +5,8 @@
 
 Прочитать:
 *  https://iamakulov.com/
+*  [Five Tips for Working with Redux in Large Applications](https://techblog.appnexus.com/five-tips-for-working-with-redux-in-large-applications-89452af4fdcb)
+*  [REACT COMPONENTS LIVING STYLE GUIDES OVERVIEW](https://www.nearform.com/blog/react-living-style-guides/)
 
 ## React constructor ES6 vs ES7
 [Источник Stackoverflow](https://stackoverflow.com/questions/35662932/react-constructor-es6-vs-es7)
