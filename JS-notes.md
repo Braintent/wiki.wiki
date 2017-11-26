@@ -20,6 +20,7 @@ calcD(..)           // calc, "вычисляет" дискриминант
 createForm(..)      // create, "создает" форму
 checkPermission(..) // check, "проверяет" разрешение, возвращает true/false
 validateValue(..)   // validate, "проверяет" введенное значение 
+postComment(..)     // post, 'добавляет' комментарий
 ```
 is.. и check.. обычно возвращают `true/false`
 
