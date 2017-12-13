@@ -110,8 +110,7 @@ class Header extends React.Component {
 ## React Router
 
 *  [Protected routes and authentication with React Router v4](https://tylermcginnis.com/react-router-protected-routes-authentication/)
-   ```
-
+```js
 const AuthButton = withRouter(({ history }) => (
   fakeAuth.isAuthenticated ? (
     <p>
@@ -123,4 +122,4 @@ const AuthButton = withRouter(({ history }) => (
     <p>You are not logged in.</p>
   )
 ))
-   ```
+```
