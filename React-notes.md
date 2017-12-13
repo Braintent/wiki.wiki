@@ -2,6 +2,7 @@
 
 Полезное:
 *  [Find your perfect React starter project](http://andrewhfarmer.com/starter-project/)
+*  [No API? No Problem! Rapid Development via Mock APIs](https://medium.freecodecamp.org/rapid-development-via-mock-apis-e559087be066) - реализация Mock API.
 
 Прочитать:
 *  https://iamakulov.com/
