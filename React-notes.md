@@ -111,6 +111,7 @@ class Header extends React.Component {
 
 *  [Protected routes and authentication with React Router v4](https://tylermcginnis.com/react-router-protected-routes-authentication/)
 ```js
+// Как работать с history.
 const AuthButton = withRouter(({ history }) => (
   fakeAuth.isAuthenticated ? (
     <p>
