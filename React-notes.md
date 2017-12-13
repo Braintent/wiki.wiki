@@ -3,6 +3,7 @@
 Полезное:
 *  [Find your perfect React starter project](http://andrewhfarmer.com/starter-project/)
 *  [No API? No Problem! Rapid Development via Mock APIs](https://medium.freecodecamp.org/rapid-development-via-mock-apis-e559087be066) - реализация Mock API.
+*  [Using a React 16 Portal to do something cool](https://hackernoon.com/using-a-react-16-portal-to-do-something-cool-2a2d627b0202) - создание нового окна в "пределах" одного приложения.
 
 Прочитать:
 *  https://iamakulov.com/
