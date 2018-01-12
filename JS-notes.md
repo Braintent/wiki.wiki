@@ -92,3 +92,7 @@ alert( number.toLocaleString() ); // 123 456 789
 ### Округление
 
 Для округления до нужного знака используйте `+n.toFixed(p)` или трюк с умножением и делением на 10.
+
+### Tagged Template Literals
+* [3 Cool Uses For Tagged Template Literals](https://www.ynonperek.com/2017/08/28/3-cool-uses-for/)
+* [The magic behind 💅 styled-components](https://mxstbr.blog/2016/11/styled-components-magic-explained/)
