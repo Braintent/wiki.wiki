@@ -140,3 +140,6 @@ const AuthButton = withRouter(({ history }) => (
 5. Accessibility ?
 6. Размер 15 Кб (в несжатом виде). Использует Paypal.
 
+## Forms
+
+[Design Better Forms](https://uxdesign.cc/design-better-forms-96fadca0f49c)
