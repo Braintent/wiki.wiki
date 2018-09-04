@@ -2,7 +2,7 @@
     > [Перевод Styling SVG <use> Content with CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/)
 2. [The Best Way to Embed SVG on HTML (2018)](https://vecta.io/blog/best-way-to-embed-svg/)
 3. [How to apply a style to an embedded SVG?](https://stackoverflow.com/a/4906603/3161291)
-
+4. [How SVG Fragment Identifiers Work](https://css-tricks.com/svg-fragment-identifiers-work/)
 ```jsx
 const ContentAfter = styled("div")`
   &:after {
