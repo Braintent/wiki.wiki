@@ -9,10 +9,17 @@
 
 ## Построение UI-kit
 
-1. [Semantic UI Components for React](https://hallister.github.io/semantic-react/)
 1. [Accessible Rich Internet Applications ](https://www.w3.org/TR/wai-aria-1.1/#combobox)
 1. [What's the difference between a modal, a popover and a popup?](https://www.quora.com/Whats-the-difference-between-a-modal-a-popover-and-a-popup)
 1. [CLICK-ANIMATION UI INSPIRATION](https://codemyui.com/tag/click-animation/)
+
+### Примеры дизайн-систем
+
+1. [Semantic UI Components for React](https://hallister.github.io/semantic-react/)
+1. [React UI Components used in Buttercup products](https://github.com/buttercup/ui)
+1. [Hack Club's design system](https://github.com/hackclub/design-system)
+1. [Joyent UI Toolkit](https://joyent-ui-toolkit.now.sh/)
+1. [Coderbox-atoms. A collection of REACT core components styled using styled-components](https://github.com/coderboxapp/coderbox-atoms)
 
 ### Autocomplete
 1. [8 Design Patterns for Autocomplete Suggestions](https://baymard.com/blog/autocomplete-design)
