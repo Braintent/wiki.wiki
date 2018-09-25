@@ -1,0 +1,1 @@
+1. [Как работает функция minmax()](http://css-live.ru/articles/kak-rabotaet-funkciya-minmax.html)
