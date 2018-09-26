@@ -1,1 +1,2 @@
 1. [Как работает функция minmax()](http://css-live.ru/articles/kak-rabotaet-funkciya-minmax.html)
+2. [Take control of your scroll: customizing pull-to-refresh and overflow effects](https://developers.google.com/web/updates/2017/11/overscroll-behavior)
