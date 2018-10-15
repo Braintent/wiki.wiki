@@ -20,6 +20,7 @@
 1. [Hack Club's design system](https://github.com/hackclub/design-system)
 1. [Joyent UI Toolkit](https://joyent-ui-toolkit.now.sh/)
 1. [Coderbox-atoms. A collection of REACT core components styled using styled-components](https://github.com/coderboxapp/coderbox-atoms)
+1. [**Reakit**. Toolkit for building composable, accessible and reliable UIs with React.](https://github.com/reakit/reakit)
 
 ### Autocomplete
 1. [8 Design Patterns for Autocomplete Suggestions](https://baymard.com/blog/autocomplete-design)
